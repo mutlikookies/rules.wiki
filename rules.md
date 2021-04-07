@@ -1,6 +1,6 @@
 # rules
 
-ERVER RULES
+SERVER RULES
 • be considerate
       - keep things peaceful between yourselves and maintain a friendly and welcoming environment
       - do not harass other users, dms included
