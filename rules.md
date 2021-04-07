@@ -1,4 +1,4 @@
-Welcome to the rules!
+# rules
 
 ERVER RULES
 • be considerate
