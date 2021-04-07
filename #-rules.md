@@ -28,4 +28,3 @@ ERVER RULES
       - discuss topics in their appropriate channels
 
 • abide by discord's ToS & community guidelines
-# rules
